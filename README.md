@@ -29,16 +29,16 @@ Last packaged on 2026-11-03.
 Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| organic | integer |  | The molecule is an organic (1) molecule or not (0) |
-| inorganic | integer |  | The molecule is an inorganic (1) molecule or not (0) |
-| organoheterocyclic | integer |  | The molecule contains a organoheterocyclic group (1) or not (0) |
-| benzenoid | integer |  | The molecule contains a benzenoid group (1) or not (0) |
-| organosulfur | integer |  | The molecule contains a organosulfur group (1) or not (0) |
-| lipid | integer |  | The molecule contains a lipid group (1) or not (0) |
-| allene | integer |  | The molecule contains a allene group (1) or not (0) |
-| phenylpropanoids_and_polyketides | integer |  | The molecule contains a phenylpropanoids_and_polyketides group (1) or not (0) |
-| carboxyl | integer |  | The molecule contains a carboxyl group (1) or not (0) |
-| organic_acid | integer |  | The molecule contains a organic_acid group (1) or not (0) |
+| organic | integer | high | The molecule is an organic (1) molecule or not (0) |
+| inorganic | integer | high | The molecule is an inorganic (1) molecule or not (0) |
+| organoheterocyclic | integer | high | The molecule contains a organoheterocyclic group (1) or not (0) |
+| benzenoid | integer | high | The molecule contains a benzenoid group (1) or not (0) |
+| organosulfur | integer | high | The molecule contains a organosulfur group (1) or not (0) |
+| lipid | integer | high | The molecule contains a lipid group (1) or not (0) |
+| allene | integer | high | The molecule contains a allene group (1) or not (0) |
+| phenylpropanoids_and_polyketides | integer | high | The molecule contains a phenylpropanoids_and_polyketides group (1) or not (0) |
+| carboxyl | integer | high | The molecule contains a carboxyl group (1) or not (0) |
+| organic_acid | integer | high | The molecule contains a organic_acid group (1) or not (0) |
 
 _10 of 163 columns are shown_
 ### Source and Deployment
